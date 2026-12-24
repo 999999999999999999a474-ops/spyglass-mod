@@ -16,5 +16,6 @@ jobs:
           cd mod && chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
-          name: spyglass
+          name: UniversalServerConnector
+          
           path: mod/build/libs/*.jar
